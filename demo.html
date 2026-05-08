@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VideoLab Demo</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        .glass {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+        }
+        .feature-card {
+            transition: transform 0.3s ease;
+        }
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+    </style>
+</head>
+<body class="p-4">
+    <div class="max-w-6xl mx-auto">
+        <!-- Header -->
+        <div class="text-center mb-12 pt-8">
+            <h1 class="text-6xl font-bold text-white mb-4">🎬 VideoLab</h1>
+            <p class="text-2xl text-white/90 mb-2">Lightweight Browser Video Editor</p>
+            <p class="text-white/70">100% Local • No Uploads • No Watermarks</p>
+        </div>
+
+        <!-- Hero Section -->
+        <div class="glass rounded-2xl p-8 mb-8 text-center">
+            <h2 class="text-3xl font-bold text-white mb-4">Edit Videos Right in Your Browser</h2>
+            <p class="text-white/80 text-lg mb-6">
+                Privacy-focused video editing without installation. All processing happens locally on your device.
+            </p>
+            <a href="index.html" class="inline-block bg-gradient-to-r from-green-400 to-blue-500 text-white px-12 py-4 rounded-xl font-bold text-lg hover:shadow-2xl transition transform hover:scale-105">
+                🚀 Launch Editor
+            </a>
+        </div>
+
+        <!-- Features Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-8">
+            <!-- Feature 1 -->
+            <div class="glass rounded-xl p-6 feature-card">
+                <div class="text-4xl mb-3">✂️</div>
+                <h3 class="text-xl font-bold text-white mb-2">Trim & Cut</h3>
+                <p class="text-white/70">Precise video trimming with visual timeline and draggable handles</p>
+            </div>
+
+            <!-- Feature 2 -->
+            <div class="glass rounded-xl p-6 feature-card">
+                <div class="text-4xl mb-3">📝</div>
+                <h3 class="text-xl font-bold text-white mb-2">Text Overlays</h3>
+                <p class="text-white/70">Add custom text at any timestamp with full control</p>
+            </div>
+
+            <!-- Feature 3 -->
+            <div class="glass rounded-xl p-6 feature-card">
+                <div class="text-4xl mb-3">🎨</div>
+                <h3 class="text-xl font-bold text-white mb-2">Visual Filters</h3>
+                <p class="text-white/70">Apply effects like grayscale, sepia, blur, and more</p>
+            </div>
+
+            <!-- Feature 4 -->
+            <div class="glass rounded-xl p-6 feature-card">
+                <div class="text-4xl mb-3">💾</div>
+                <h3 class="text-xl font-bold text-white mb-2">Export</h3>
+                <p class="text-white/70">Download your edited videos in WebM format</p>
+            </div>
+
+            <!-- Feature 5 -->
+            <div class="glass rounded-xl p-6 feature-card">
+                <div class="text-4xl mb-3">🔒</div>
+                <h3 class="text-xl font-bold text-white mb-2">Privacy First</h3>
+                <p class="text-white/70">Your videos never leave your device. Zero tracking.</p>
+            </div>
+
+            <!-- Feature 6 -->
+            <div class="glass rounded-xl p-6 feature-card">
+                <div class="text-4xl mb-3">⚡</div>
+                <h3 class="text-xl font-bold text-white mb-2">No Installation</h3>
+                <p class="text-white/70">Works instantly in any modern browser</p>
+            </div>
+        </div>
+
+        <!-- Tech Stack -->
+        <div class="glass rounded-2xl p-8 mb-8">
+            <h2 class="text-2xl font-bold text-white mb-6 text-center">Built With Modern Web Technologies</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 text-center">
+                <div>
+                    <div class="text-3xl mb-2">🟨</div>
+                    <p class="text-white font-semibold">Vanilla JS</p>
+                </div>
+                <div>
+                    <div class="text-3xl mb-2">🎨</div>
+                    <p class="text-white font-semibold">Canvas API</p>
+                </div>
+                <div>
+                    <div class="text-3xl mb-2">🎥</div>
+                    <p class="text-white font-semibold">MediaRecorder</p>
+                </div>
+                <div>
+                    <div class="text-3xl mb-2">💨</div>
+                    <p class="text-white font-semibold">Tailwind CSS</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Keyboard Shortcuts -->
+        <div class="glass rounded-2xl p-8 mb-8">
+            <h2 class="text-2xl font-bold text-white mb-6 text-center">⌨️ Keyboard Shortcuts</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+                <div class="bg-white/10 rounded-lg p-4 text-center">
+                    <kbd class="bg-white/20 px-3 py-1 rounded text-white font-mono">Space</kbd>
+                    <p class="text-white/70 mt-2">Play / Pause</p>
+                </div>
+                <div class="bg-white/10 rounded-lg p-4 text-center">
+                    <kbd class="bg-white/20 px-3 py-1 rounded text-white font-mono">←</kbd>
+                    <p class="text-white/70 mt-2">Seek -5s</p>
+                </div>
+                <div class="bg-white/10 rounded-lg p-4 text-center">
+                    <kbd class="bg-white/20 px-3 py-1 rounded text-white font-mono">→</kbd>
+                    <p class="text-white/70 mt-2">Seek +5s</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- CTA -->
+        <div class="text-center mb-8">
+            <a href="index.html" class="inline-block bg-white text-purple-600 px-12 py-4 rounded-xl font-bold text-lg hover:bg-purple-50 transition transform hover:scale-105">
+                Start Editing Now →
+            </a>
+        </div>
+
+        <!-- Footer -->
+        <div class="text-center text-white/60 text-sm pb-8">
+            <p>✨ Made with ❤️ for Daily Project Challenge</p>
+            <p class="mt-2">Open Source • MIT License</p>
+        </div>
+    </div>
+</body>
+</html>
